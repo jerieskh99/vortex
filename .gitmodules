@@ -10,3 +10,6 @@
 [submodule "third_party/hardfloat"]
 	path = third_party/hardfloat
 	url = https://github.com/bsg-external/HardFloat.git
+[submodule "tutorials/vortex_tutorials"]
+	path = tutorials/vortex_tutorials
+	url = https://github.com/vortexgpgpu/vortex_tutorials.git
