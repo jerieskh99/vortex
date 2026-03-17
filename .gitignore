@@ -3,3 +3,5 @@
 *.cache
 *.code-workspace
 miscs/apptainer/vortex.sif
+tutorials/vortex_tutorials/
+tutorials/vortex_tutorials/
